@@ -2,9 +2,9 @@
 
 Turn a year of GitHub contributions into a rally circuit. Pick a lane, catch the lime boost arrows, and send a friend a link to race your fastest lap.
 
-**[Play Commit Rally](https://unique50101.github.io/commit-rally/)** · [Set up your own circuit](#publish-your-own-circuit) · [GitHub Action](https://github.com/marketplace/actions/commit-rally)
+**[Play Commit Rally](https://uniqueopensource.github.io/commit-rally/)** · [Set up your own circuit](#publish-your-own-circuit) · [GitHub Action](https://github.com/marketplace/actions/commit-rally)
 
-[![An exhibition lap in Commit Rally. The lime car changes lanes to hit boost gates while a cyan ghost follows its recorded line.](https://raw.githubusercontent.com/Unique50101/commit-rally/main/assets/commit-rally.gif)](https://unique50101.github.io/commit-rally/)
+[![An exhibition lap in Commit Rally. The lime car changes lanes to hit boost gates while a cyan ghost follows its recorded line.](https://raw.githubusercontent.com/uniqueopensource/commit-rally/main/assets/commit-rally.gif)](https://uniqueopensource.github.io/commit-rally/)
 
 *Accelerated replay from the game engine on the exhibition circuit. Select the GIF to drive the live circuit.*
 
@@ -42,7 +42,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: Unique50101/commit-rally@v1.0.0
+      - uses: uniqueopensource/commit-rally@v1.0.0
         with:
           username: octocat
       - uses: actions/upload-pages-artifact@v3
