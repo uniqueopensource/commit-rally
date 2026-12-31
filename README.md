@@ -86,3 +86,10 @@ The `directory` output contains the generated site's workspace-relative path. Th
 ## Run locally
 
 With Python 3 installed, run `python -m http.server 8000 --directory docs` and open **http://localhost:8000** for the included exhibition circuit. Run `node --test` with Node.js 22 or newer to check track generation and replay integrity.
+
+<!-- CONTRIBUTORS:START -->
+<h2>Contributors <a href="https://github.com/uniqueopensource/commit-rally/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/commit-rally/main/.github/contributors/count.svg" alt="1" height="20" align="top"/></a></h2>
+<p>
+  <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/commit-rally/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+</p>
+<!-- CONTRIBUTORS:END -->
