@@ -1,8 +1,29 @@
-# Commit Rally 🏁
+<div align="center">
 
-Turn a year of GitHub contributions into a rally circuit. Pick a lane, catch the lime boost arrows, and send a friend a link to race your fastest lap.
+<h1>Commit Rally 🏁</h1>
+
+**Turn a year of GitHub contributions into a rally circuit.**
+
+Catch the boost arrows, and send a friend a link to race your fastest lap.
 
 **[Play Commit Rally](https://uniqueopensource.github.io/commit-rally/)** · [Set up your own circuit](#publish-your-own-circuit) · [GitHub Action](https://github.com/marketplace/actions/commit-rally)
+
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/commit-rally?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/commit-rally/stargazers)
+
+</div>
+
+**Windows, macOS and Linux**
+
+```sh
+git clone https://github.com/uniqueopensource/commit-rally
+cd commit-rally
+```
+
+With Python installed, start it and open http://localhost:8000. On Windows, type `py` instead of `python3`.
+
+```sh
+python3 -m http.server 8000 --directory docs
+```
 
 [![An exhibition lap in Commit Rally. The lime car changes lanes to hit boost gates while a cyan ghost follows its recorded line.](https://raw.githubusercontent.com/uniqueopensource/commit-rally/main/assets/commit-rally.gif)](https://uniqueopensource.github.io/commit-rally/)
 
