@@ -8,7 +8,6 @@ Catch the boost arrows, and send a friend a link to race your fastest lap.
 
 **[Play Commit Rally](https://uniqueopensource.github.io/commit-rally/)** · [Set up your own circuit](#publish-your-own-circuit) · [GitHub Action](https://github.com/marketplace/actions/commit-rally)
 
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/commit-rally?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/commit-rally/stargazers)
 
 </div>
 
